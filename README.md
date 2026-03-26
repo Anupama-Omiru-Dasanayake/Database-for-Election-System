@@ -62,6 +62,7 @@ Electra-UK-Election-Database
 ├── README.md
 ├── electionDatabase.sql
 └── entityRelationshipDiagram.svg
+└── entityRelationshipDiagramPNG.png
 ```
 
 ---
