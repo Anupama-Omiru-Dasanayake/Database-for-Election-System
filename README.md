@@ -5,7 +5,7 @@ A relational database system designed to manage election processes, including vo
 
 The following diagram represents the database structure and relationships between entities used in the system.
 
-![ER Diagram](entityRelationshipDiagram.svg)
+![ER Diagram](entityRelationshipDiagramPNG.png)
 
 ---
 
